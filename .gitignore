@@ -1,0 +1,21 @@
+build/
+CMakeFiles/
+
+.vscode/
+*.user
+*.swp
+*.swo
+*.log
+*.tmp
+*.bak
+
+# Ignore C++ specific files
+*.obj
+*.exe
+*.dll
+*.lib
+*.pdb
+*.out
+*.o
+*.a
+*.so
