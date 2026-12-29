@@ -43,14 +43,16 @@ After building the project, you can run the server and client applications. Make
 
 1. Start the server:
    ```bash
-   ./server/server
+   ./bin/server 3490
    ```
 
 2. In a separate terminal, run the client:
    ```bash
-   ./client/client
+   ./bin/client 127.0.0.1 3490
    ```
 
-## License
+## Message format
 
-This project is licensed under the MIT License. See the LICENSE file for more details.
+Each message is a 4-byte length in network byte order, followed by the text. The limit is 1024 bytes.
+
+The server handles one client. It answers `ping`, `time` and `help`, ends on `quit` or `exit`, and echoes anything else. In the supplied client, `quit` and `exit` close the connection without sending a message.

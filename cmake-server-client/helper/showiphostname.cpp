@@ -1,3 +1,8 @@
+/**
+ * @file showiphostname.cpp
+ * @brief Prints the IPv4 addresses that a host name resolves to.
+ */
+
 #include <iostream>
 #include <string>
 #include <cstring>
